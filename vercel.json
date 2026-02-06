@@ -21,6 +21,6 @@
     }
   ],
   "env": {
-    "ANTHROPIC_API_KEY": "@anthropic_api_key"
+    "ANTHROPIC_API_KEY": "sk-5a2cd50e01894e299790e68e25bcf4ba"
   }
 }
