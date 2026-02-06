@@ -1,0 +1,17 @@
+{
+  "name": "ai-document-classifier",
+  "version": "1.0.0",
+  "description": "AI-powered document classification and archiving system",
+  "scripts": {
+    "dev": "python app.py"
+  },
+  "keywords": [
+    "ai",
+    "document",
+    "classification",
+    "claude",
+    "anthropic"
+  ],
+  "author": "",
+  "license": "MIT"
+}
